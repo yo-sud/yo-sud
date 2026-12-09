@@ -90,9 +90,13 @@ Lo que fui construyendo semana a semana en Programación Móvil: MiBodega, CafeC
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" />
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=26&center=true&vCenter=true&width=500&height=50&duration=1&pause=100000&color=BF91F3&lines=Mis+contribuciones" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=26&center=true&vCenter=true&width=500&height=50&duration=1&pause=100000&color=BF91F3&background=0D1117&lines=Mis+contribuciones" />
   <br/>
-  <img alt="Mis contribuciones en GitHub" src="https://raw.githubusercontent.com/TU_USUARIO/TU_USUARIO/output/github-snake.svg" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yo-sud/yo-sud/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yo-sud/yo-sud/output/github-snake.svg" />
+    <img alt="Mis contribuciones en GitHub" src="https://raw.githubusercontent.com/yo-sud/yo-sud/output/github-snake.svg" />
+  </picture>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" />
